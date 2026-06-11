@@ -47,7 +47,7 @@ export default function LuxuryDentistPage() {
           tag="Trusted Dental Clinic"
           tagIcon={Sparkles}
           background={{ variant: "glowing-orb" }}
-          imageSrc="http://img.b2bpic.net/free-photo/d-christmas-red-background_173207-2026.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/dental-clinic-interior.jpg"
           imageAlt="Modern dental clinic interior in Latur"
           imagePosition="right"
           kpis={[
@@ -159,7 +159,7 @@ export default function LuxuryDentistPage() {
           description="Experience unparalleled dental care at Laturiya Dental Care. Located at 1st Floor, Rathi Town Center, MG Rd, opposite Ambedkar Park, near HDFC Bank, Sawe Wadi, Latur, Maharashtra 413512. Phone: 098505 00765."
           background={{ variant: "plain" }}
           useInvertedBackground={true}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=d5ts72"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/dental-clinic-interior.jpg"
           imageAlt="Comfortable consultation room at Laturiya Dental Care"
           mediaPosition="right"
           mediaAnimation="slide-up"
